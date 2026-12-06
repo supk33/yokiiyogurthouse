@@ -1,0 +1,89 @@
+{
+  "size": {
+    "width": 2500,
+    "height": 1686
+  },
+  "selected": true,
+  "name": "yokii-main-menu",
+  "chatBarText": "เมนู",
+  "areas": [
+    {
+      "bounds": {
+        "x": 0,
+        "y": 300,
+        "width": 833,
+        "height": 693
+      },
+      "action": {
+        "type": "uri",
+        "label": "ดูเมนู",
+        "uri": "https://www.yokiiyogurthouse.com/menu"
+      }
+    },
+    {
+      "bounds": {
+        "x": 833,
+        "y": 300,
+        "width": 834,
+        "height": 693
+      },
+      "action": {
+        "type": "message",
+        "label": "สั่งเดลิเวอรี่",
+        "text": "สั่งเดลิเวอรี"
+      }
+    },
+    {
+      "bounds": {
+        "x": 1667,
+        "y": 300,
+        "width": 833,
+        "height": 693
+      },
+      "action": {
+        "type": "message",
+        "label": "สะสมแต้ม",
+        "text": "สะสมแต้ม"
+      }
+    },
+    {
+      "bounds": {
+        "x": 0,
+        "y": 993,
+        "width": 833,
+        "height": 693
+      },
+      "action": {
+        "type": "uri",
+        "label": "พิกัดร้าน",
+        "uri": "https://share.google/JXWlRNnCJHvu3hhaK"
+      }
+    },
+    {
+      "bounds": {
+        "x": 833,
+        "y": 993,
+        "width": 834,
+        "height": 693
+      },
+      "action": {
+        "type": "uri",
+        "label": "เว็บไซต์",
+        "uri": "https://www.yokiiyogurthouse.com"
+      }
+    },
+    {
+      "bounds": {
+        "x": 1667,
+        "y": 993,
+        "width": 833,
+        "height": 693
+      },
+      "action": {
+        "type": "uri",
+        "label": "ติดต่อร้าน",
+        "uri": "https://www.yokiiyogurthouse.com/contact"
+      }
+    }
+  ]
+}
