@@ -4,7 +4,8 @@ import "server-only";
 // Leave `url` empty to hide a platform until its link is ready.
 const PLATFORMS = [
   { name: "LINE MAN / Wongnai", color: "#06C755", url: "https://wongn.ai/22AXMh" },
-  { name: "Grab", color: "#00B14F", url: "https://r.grab.com/o/kEU0K01x" },
+  // Hidden until Grab approves the store; restore url: "https://r.grab.com/o/kEU0K01x"
+  { name: "Grab", color: "#00B14F", url: "" },
   { name: "Shopee Food", color: "#EE4D2D", url: "https://spf.shopee.co.th/1LhtmQtPxu" },
 ];
 
